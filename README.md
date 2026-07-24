@@ -28,7 +28,7 @@ This project presents an interactive Power BI dashboard developed using the Blin
 - Microsoft Excel
 ---
 ## Dashboard Preview
-![Dashboard](Images/Dashboard_Overview.png)
+![Dashboard](Blinkit_Dashboard_Overview.png)
 ---
 ## Folder Structure
 ```
